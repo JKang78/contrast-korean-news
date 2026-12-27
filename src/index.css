@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 32 52% 96%;
+    --foreground: 26 30% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 26 30% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 26 30% 14%;
+
+    --primary: 18 78% 48%;
+    --primary-foreground: 32 60% 98%;
+
+    --secondary: 40 26% 92%;
+    --secondary-foreground: 26 28% 20%;
+
+    --muted: 36 24% 88%;
+    --muted-foreground: 26 15% 45%;
+
+    --accent: 24 28% 90%;
+    --accent-foreground: 26 28% 22%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 32 20% 85%;
+    --input: 32 20% 85%;
+    --ring: 18 78% 48%;
+
+    --radius: 0.75rem;
+
+    /* Ideology colors - warm/cool pairs */
+    --ideology-left: 205 75% 46%;
+    --ideology-left-soft: 205 68% 88%;
+    --ideology-center: 36 58% 52%;
+    --ideology-center-soft: 36 46% 88%;
+    --ideology-right: 12 78% 48%;
+    --ideology-right-soft: 12 65% 88%;
+
+    --sidebar-background: 40 30% 94%;
+    --sidebar-foreground: 26 30% 18%;
+    --sidebar-primary: 18 78% 48%;
+    --sidebar-primary-foreground: 32 60% 98%;
+    --sidebar-accent: 36 20% 90%;
+    --sidebar-accent-foreground: 26 30% 18%;
+    --sidebar-border: 32 20% 83%;
+    --sidebar-ring: 18 78% 48%;
+  }
+
+  .dark {
+    --background: 27 22% 8%;
+    --foreground: 32 52% 96%;
+
+    --card: 27 22% 12%;
+    --card-foreground: 32 52% 96%;
+
+    --popover: 27 22% 12%;
+    --popover-foreground: 32 52% 96%;
+
+    --primary: 18 84% 62%;
+    --primary-foreground: 28 60% 12%;
+
+    --secondary: 24 20% 18%;
+    --secondary-foreground: 32 52% 92%;
+
+    --muted: 24 18% 24%;
+    --muted-foreground: 32 22% 70%;
+
+    --accent: 32 32% 20%;
+    --accent-foreground: 32 52% 92%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 24 30% 8%;
+
+    --border: 27 18% 20%;
+    --input: 27 18% 20%;
+    --ring: 18 84% 62%;
+
+    --ideology-left: 205 78% 64%;
+    --ideology-left-soft: 205 60% 26%;
+    --ideology-center: 40 58% 58%;
+    --ideology-center-soft: 40 32% 26%;
+    --ideology-right: 12 80% 60%;
+    --ideology-right-soft: 12 50% 28%;
+
+    --sidebar-background: 25 24% 10%;
+    --sidebar-foreground: 32 52% 92%;
+    --sidebar-primary: 18 84% 62%;
+    --sidebar-primary-foreground: 28 60% 10%;
+    --sidebar-accent: 24 22% 16%;
+    --sidebar-accent-foreground: 32 52% 92%;
+    --sidebar-border: 27 18% 22%;
+    --sidebar-ring: 18 84% 62%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.8;
+    font-size: 1.0625rem;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+    font-weight: 700;
+    line-height: 1.15;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl lg:text-3xl;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  p {
+    line-height: 1.9;
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+  }
+}

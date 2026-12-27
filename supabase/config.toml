@@ -1,0 +1,13 @@
+project_id = "contrast-local"
+
+[functions.suggest-keywords]
+verify_jwt = false
+
+[functions.collect-trending]
+verify_jwt = false
+
+[functions.collect-naver-trending]
+verify_jwt = false
+
+[functions.collect-rss]
+verify_jwt = false
